@@ -1,0 +1,17 @@
+[project]
+name = "jin"
+version = "0.2.0"
+description = "Local issue tracking CLI with model-driven triage"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+jin = "jin.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["jin"]

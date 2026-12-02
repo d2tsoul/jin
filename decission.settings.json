@@ -1,0 +1,38 @@
+{
+  "enabled": true,
+  "model": "d1.3-ultra",
+  "baseUrl": "https://openrouter.ai/api/v1",
+  "apiKeyEnv": "OPENROUTER_API_KEY",
+  "temperature": 0,
+  "parameters": [
+    "The title names one concrete outcome.",
+    "The description gives enough detail to start work without asking questions.",
+    "The issue is not a duplicate of another open issue in the project.",
+    "The issue is small enough for one piece of work, or it is split into sub-issues."
+  ],
+  "cancelOnReject": false,
+  "assignModel": true,
+  "routing": [
+    {
+      "taskType": "backend",
+      "description": "Servers, APIs, databases, infrastructure",
+      "label": "gemini:neon high"
+    },
+    {
+      "taskType": "ios",
+      "description": "iOS and Swift app work",
+      "label": "claude:sonnet 5.5 medium"
+    },
+    {
+      "taskType": "frontend",
+      "description": "Web UI and styling",
+      "label": "claude:sonnet 5.5 medium"
+    },
+    {
+      "taskType": "architecture",
+      "description": "Design, hard debugging, cross-cutting refactors",
+      "label": "claude:opus 5.5 medium"
+    }
+  ],
+  "defaultLabel": null
+}

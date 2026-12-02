@@ -1,0 +1,7 @@
+.jin
+__pycache__/
+*.egg-info/
+.venv/
+build/
+docs/
+test/
